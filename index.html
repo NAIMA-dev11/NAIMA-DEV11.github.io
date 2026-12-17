@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio-naima</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        section { scroll-margin-top: 70px; }
+
+        h2 { font-weight: 700; margin-bottom: 32px; }
+        h2::after {
+            content: "";
+            display: block;
+            width: 48px;
+            height: 3px;
+            background: #0d6efd;
+            margin-top: 8px;
+        }
+
+        .photo {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border: 6px solid #fff;
+        }
+
+        .carte { transition: transform 0.2s, box-shadow 0.2s; }
+        .carte:hover { transform: translateY(-4px); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg border-bottom shadow-sm bg-white sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#accueil">NAIMA ES-SADANI</a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#a-propos">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item ms-lg-3"><a class="btn btn-outline-primary btn-sm" href="cv.pdf">CV</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="accueil" class=" bg-light py-5">
+            <div class="container py-4">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-7 mt-5">
+                        <span class="badge text-bg-primary rounded-pill mb-3">Disponible pour un stage</span>
+                        <p>Bonjour, je suis </p>
+                        <h1 class="display-4 fw-bold ">NAIMA ES-SADANI</h1>
+                        <p>Étudiante à l'OFPPT, je conçois des sites web responsives avec HTML, CSS et Bootstrap.</p>
+                        <a class="btn btn-primary me-2" href="#projets">Voir mes projets</a>
+                        <a class="btn btn-outline-primary" href="#contact">Me contacter</a>
+                        <a class="btn btn-outline-primary ms-2" href="cv.pdf" download="Naima_EsSadani_CV.pdf">Télécharger mon CV</a>
+                    </div>
+                    <div class="col-md-5 text-center">
+                        <img src="photo.png" alt="naima" class="photo rounded-circle shadow img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-propos" class="py-5">
+            <div class="container">
+                <h2>À propos</h2>
+                <div class="row g-3">
+                    <div class="col-md-7">
+                        <p>Actuellement étudiante en première année de Technicien Spécialisé en Développement Digital à l'OFPPT-ISTA-RN de Casablanca,
+                        je possède des connaissances de base en HTML5, CSS3, Bootstrap 5 et Python, ainsi qu'en algorithmes, responsive design et SQL.
+                        Passionnée par les nouvelles technologies et le développement web,
+                        je suis curieuse, motivée et toujours désireuse d'apprendre et d'améliorer mes compétences.
+                        J'aime découvrir de nouveaux outils numériques et relever de nouveaux défis.</p>
+                    </div>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3 class="fs-6 text-primary">Localisation</h3>
+                            <p class="mb-0">Casablanca, Maroc</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3 class="fs-6 text-primary">Langues</h3>
+                            <p class="mb-0">Arabe, français, anglais</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3 class="fs-6 text-primary">Centres d'intérêt</h3>
+                            <p class="mb-0"> Découverte, lecture, voyage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="competences" class="py-5">
+            <div class="container">
+                <h2>Compétences</h2>
+                <div class="row g-3">
+
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3>Front-end</h3>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge text-dark bg-secondary rounded-pill">HTML</span>
+                                <span class="badge text-dark bg-secondary rounded-pill">CSS</span>
+                                <span class="badge text-dark bg-secondary rounded-pill">Bootstrap</span>
+                                <span class="badge text-dark bg-secondary rounded-pill">Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 border border-secondary">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3>Back-end et données</h3>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge text-dark bg-secondary">Python</span>
+                                <span class="badge text-dark bg-secondary">Algorithmique</span>
+                                <span class="badge text-dark bg-secondary">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 border border-secondary">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3>Outils</h3>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge text-dark bg-secondary rounded-pill">GitHub</span>
+                                <span class="badge text-dark bg-secondary rounded-pill">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 border border-secondary">
+                        <div class="card border-0 shadow-sm p-3 h-100 carte">
+                            <h3>Soft skills</h3>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge text-dark bg-secondary rounded-pill ">Curieuse</span>
+                                <span class="badge text-dark bg-secondary rounded-pill ">Motivée</span>
+                                <span class="badge text-dark bg-secondary rounded-pill ">Esprit d'équipe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="bg-light py-5">
+            <div class="container">
+                <h2>Projets</h2>
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100 carte">
+                            <img src="images/agence_voyage.png" class="card-img-top" alt="Capture d'écran du site de l'agence de voyage : cartes de destinations au Maroc">
+                            <div class="card-body">
+                                <h3 class="fs-5">Agence de voyage</h3>
+                                <p class="text-secondary">Site de présentation de destinations marocaines (Marrakech, Chefchaouen, Essaouira) avec des cartes illustrées, des badges de promotion et des barres de progression des places réservées.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge text-bg-secondary rounded-pill">HTML5</span>
+                                    <span class="badge text-bg-secondary rounded-pill">CSS3</span>
+                                    <span class="badge text-bg-secondary rounded-pill">Bootstrap 5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100 carte">
+                            <img src="images/bibliotheque_numerique.png" class="card-img-top" alt="Capture d'écran de la page d'accueil de la bibliothèque numérique">
+                            <div class="card-body">
+                                <h3 class="fs-5">Bibliothèque numérique</h3>
+                                <p class="text-secondary">Plateforme de ressources pédagogiques (cours, examens, stages, orientation, certificats) avec un menu de navigation, une barre de recherche et un espace de connexion.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge text-bg-secondary rounded-pill">HTML5</span>
+                                    <span class="badge text-bg-secondary rounded-pill">CSS3</span>
+                                    <span class="badge text-bg-secondary rounded-pill">Bootstrap 5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="bg-light py-5">
+            <div class="container">
+                <h2>Me contacter</h2>
+                <p>Je suis disponible pour un stage. Écris-moi :</p>
+                <p class="text-secondary">Casablanca, Maroc</p>
+                <a class="btn btn-primary me-2" href="mailto:essadaninaima73@gmail.com">Envoyer un email</a>
+                <a class="btn btn-outline-primary me-2" href="https://www.linkedin.com/in/naima-es-sadani-655109454">LinkedIn</a>
+                <a class="btn btn-outline-primary" href="https://github.com/NAIMA-DEV11">GitHub</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-3 border-top text-center">
+        <small>© 2026 Naima Es-Sadani</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
